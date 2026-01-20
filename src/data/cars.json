@@ -1,0 +1,536 @@
+[
+  {
+    "id": 1,
+    "name": "BMW X5",
+    "brand": "BMW",
+    "modelYear": "2023",
+    "price": "$85,500",
+    "priceNumber": 85500,
+    "colors": ["#000000", "#FFFFFF", "#1F4E78"],
+    "images": [
+      "https://images.unsplash.com/photo-1615908397724-6dc711db34a7?q=80&w=2232&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1637913071927-7969c41ac85c?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1652453456487-f5be1b89a38b?q=80&w=1064&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    ],
+    "specs": {
+      "engine": "3.0L Twin-Turbo",
+      "horsepower": "335 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "645L"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Tesla Model 3",
+    "brand": "Tesla",
+    "modelYear": "2024",
+    "price": "$52,990",
+    "priceNumber": 52990,
+    "colors": ["#FFFFFF", "#000000", "#2E3440"],
+    "images": [
+      "https://images.unsplash.com/photo-1610470832703-95d40c3fad55?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1553260188-75a8d6205b6c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1667677506621-3f5492c0d773?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "Electric Motor",
+      "horsepower": "283 HP",
+      "fuelType": "Electric",
+      "transmission": "Single Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "425L"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Mercedes C-Class",
+    "brand": "Mercedes-Benz",
+    "modelYear": "2023",
+    "price": "$48,750",
+    "priceNumber": 48750,
+    "colors": ["#FFFFFF", "#C0C0C0", "#000000"],
+    "images": [
+      "https://images.unsplash.com/photo-1601320086349-64720d50c1d8?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1634205917823-b0e09325d2cd?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "2.0L Turbo",
+      "horsepower": "255 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 9-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "455L"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Audi A4",
+    "brand": "Audi",
+    "modelYear": "2023",
+    "price": "$45,500",
+    "priceNumber": 45500,
+    "colors": ["#000000", "#FFFFFF", "#8B0000"],
+    "images": [
+      "https://images.unsplash.com/photo-1629098051931-2b6f3e7933d7?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      
+    ],
+    "specs": {
+      "engine": "2.0L TFSI",
+      "horsepower": "201 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 7-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "435L"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Porsche 911",
+    "brand": "Porsche",
+    "modelYear": "2023",
+    "price": "$102,300",
+    "priceNumber": 102300,
+    "colors": ["#FFD700", "#000000", "#FFFFFF"],
+    "images": [
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    ],
+    "specs": {
+      "engine": "3.0L Twin-Turbo",
+      "horsepower": "379 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 4,
+      "trunk": "132L"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Ford Mustang",
+    "brand": "Ford",
+    "modelYear": "2023",
+    "price": "$42,995",
+    "priceNumber": 42995,
+    "colors": ["#FF0000", "#000000", "#FFFFFF"],
+    "images": [
+      "https://images.unsplash.com/photo-1550355291-bbee04a92027?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1550355291-bbee04a92027?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1553882900-980246013797?w=800&h=600&fit=crop&q=80"
+    ],
+    "specs": {
+      "engine": "5.0L V8",
+      "horsepower": "480 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 10-Speed",
+      "mileage": "0 KM",
+      "seats": 4,
+      "trunk": "408L"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Range Rover Sport",
+    "brand": "Land Rover",
+    "modelYear": "2024",
+    "price": "$95,000",
+    "priceNumber": 95000,
+    "colors": ["#000000", "#FFFFFF", "#2F4F4F"],
+    "images": [
+      "https://tmna.assetscs.toyota.com/is/image/lexusaemcs/lexus/images/models/es/2023/gallery/Lexus-ES-gallery-thumbnail-desktop-1440x811-LEX-ESH-MY23-0010.jpg?wid=1440&hei=811",
+      "https://images.unsplash.com/photo-1638686302275-0e87df720aca?q=80&w=928&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "3.0L Turbo",
+      "horsepower": "355 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "784L"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Lexus ES 350",
+    "brand": "Lexus",
+    "modelYear": "2023",
+    "price": "$46,950",
+    "priceNumber": 46950,
+    "colors": ["#C0C0C0", "#000000", "#FFFFFF"],
+    "images": [
+      "https://images.unsplash.com/photo-1625231334168-35067f8853ed?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "3.5L V6",
+      "horsepower": "302 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "454L"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Chevrolet Corvette",
+    "brand": "Chevrolet",
+    "modelYear": "2024",
+    "price": "$68,400",
+    "priceNumber": 68400,
+    "colors": ["#FF0000", "#FFD700", "#000000"],
+    "images": [
+      "https://images.unsplash.com/photo-1612071078206-bc912b559e3a?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "6.2L V8",
+      "horsepower": "495 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 2,
+      "trunk": "357L"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Toyota Camry",
+    "brand": "Toyota",
+    "modelYear": "2024",
+    "price": "$32,500",
+    "priceNumber": 32500,
+    "colors": ["#FFFFFF", "#000000", "#2F4F4F"],
+    "images": [
+      "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "2.5L 4-Cylinder",
+      "horsepower": "203 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "442L"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Honda Accord",
+    "brand": "Honda",
+    "modelYear": "2024",
+    "price": "$31,990",
+    "priceNumber": 31990,
+    "colors": ["#000000", "#FFFFFF", "#C0C0C0"],
+    "images": [
+      "https://images.unsplash.com/photo-1590362891991-f776e747a588?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "1.5L Turbo",
+      "horsepower": "192 HP",
+      "fuelType": "Petrol",
+      "transmission": "CVT",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "473L"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Nissan GTR",
+    "brand": "Nissan",
+    "modelYear": "2023",
+    "price": "$115,000",
+    "priceNumber": 115000,
+    "colors": ["#FF0000", "#000000", "#C0C0C0"],
+    "images": [
+      "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "3.8L Twin-Turbo V6",
+      "horsepower": "565 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 6-Speed",
+      "mileage": "0 KM",
+      "seats": 4,
+      "trunk": "315L"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Volkswagen Golf GTI",
+    "brand": "Volkswagen",
+    "modelYear": "2024",
+    "price": "$35,290",
+    "priceNumber": 35290,
+    "colors": ["#FF0000", "#FFFFFF", "#000000"],
+    "images": [
+      "https://images.unsplash.com/photo-1622987437805-5c6f7c2609d7?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "2.0L Turbo",
+      "horsepower": "241 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 7-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "380L"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Hyundai Ioniq 5",
+    "brand": "Hyundai",
+    "modelYear": "2024",
+    "price": "$48,500",
+    "priceNumber": 48500,
+    "colors": ["#FFFFFF", "#000000", "#0000FF"],
+    "images": [
+      "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "Electric Motor",
+      "horsepower": "320 HP",
+      "fuelType": "Electric",
+      "transmission": "Single Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "531L"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Mazda CX-5",
+    "brand": "Mazda",
+    "modelYear": "2024",
+    "price": "$34,450",
+    "priceNumber": 34450,
+    "colors": ["#8B0000", "#FFFFFF", "#000000"],
+    "images": [
+      "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "2.5L 4-Cylinder",
+      "horsepower": "187 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 6-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "875L"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Subaru WRX",
+    "brand": "Subaru",
+    "modelYear": "2024",
+    "price": "$36,995",
+    "priceNumber": 36995,
+    "colors": ["#0000FF", "#FFFFFF", "#000000"],
+    "images": [
+      "https://images.unsplash.com/photo-1619405399517-d7fce0f13302?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "2.4L Turbo",
+      "horsepower": "271 HP",
+      "fuelType": "Petrol",
+      "transmission": "Manual 6-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "340L"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Jeep Wrangler",
+    "brand": "Jeep",
+    "modelYear": "2024",
+    "price": "$39,990",
+    "priceNumber": 39990,
+    "colors": ["#228B22", "#000000", "#FFFFFF"],
+    "images": [
+      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "3.6L V6",
+      "horsepower": "285 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "548L"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Volvo XC90",
+    "brand": "Volvo",
+    "modelYear": "2024",
+    "price": "$62,950",
+    "priceNumber": 62950,
+    "colors": ["#FFFFFF", "#000000", "#2F4F4F"],
+    "images": [
+      "https://images.unsplash.com/photo-1597220457711-ba9917ed6c59?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "2.0L Turbo",
+      "horsepower": "316 HP",
+      "fuelType": "Hybrid",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 7,
+      "trunk": "640L"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Jaguar F-Type",
+    "brand": "Jaguar",
+    "modelYear": "2023",
+    "price": "$74,900",
+    "priceNumber": 74900,
+    "colors": ["#000080", "#FF0000", "#FFFFFF"],
+    "images": [
+      "https://images.unsplash.com/photo-1660636706902-5a86aae49a49?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "5.0L V8",
+      "horsepower": "444 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 2,
+      "trunk": "310L"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Cadillac Escalade",
+    "brand": "Cadillac",
+    "modelYear": "2024",
+    "price": "$82,990",
+    "priceNumber": 82990,
+    "colors": ["#000000", "#FFFFFF", "#C0C0C0"],
+    "images": [
+      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "6.2L V8",
+      "horsepower": "420 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 10-Speed",
+      "mileage": "0 KM",
+      "seats": 7,
+      "trunk": "722L"
+    }
+  },
+  {
+    "id": 21,
+    "name": "Kia EV6",
+    "brand": "Kia",
+    "modelYear": "2024",
+    "price": "$50,900",
+    "priceNumber": 50900,
+    "colors": ["#00FF00", "#FFFFFF", "#000000"],
+    "images": [
+      "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "Electric Motor",
+      "horsepower": "320 HP",
+      "fuelType": "Electric",
+      "transmission": "Single Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "520L"
+    }
+  },
+  {
+    "id": 22,
+    "name": "Genesis G80",
+    "brand": "Genesis",
+    "modelYear": "2024",
+    "price": "$58,750",
+    "priceNumber": 58750,
+    "colors": ["#C0C0C0", "#000000", "#FFFFFF"],
+    "images": [
+      "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "2.5L Turbo",
+      "horsepower": "300 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "402L"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Alfa Romeo Giulia",
+    "brand": "Alfa Romeo",
+    "modelYear": "2023",
+    "price": "$46,995",
+    "priceNumber": 46995,
+    "colors": ["#FF0000", "#FFFFFF", "#000000"],
+    "images": [
+      "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "2.0L Turbo",
+      "horsepower": "280 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "480L"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Polestar 2",
+    "brand": "Polestar",
+    "modelYear": "2024",
+    "price": "$54,900",
+    "priceNumber": 54900,
+    "colors": ["#FFFFFF", "#000000", "#FFD700"],
+    "images": [
+      "https://images.unsplash.com/photo-1610470832703-95d40c3fad55?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "Electric Motor",
+      "horsepower": "408 HP",
+      "fuelType": "Electric",
+      "transmission": "Single Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "405L"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Lamborghini Huracan",
+    "brand": "Lamborghini",
+    "modelYear": "2023",
+    "price": "$248,295",
+    "priceNumber": 248295,
+    "colors": ["#FFD700", "#FF0000", "#000000"],
+    "images": [
+      "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "specs": {
+      "engine": "5.2L V10",
+      "horsepower": "631 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 7-Speed",
+      "mileage": "0 KM",
+      "seats": 2,
+      "trunk": "100L"
+    }
+  }
+]
